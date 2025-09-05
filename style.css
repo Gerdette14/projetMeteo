@@ -1,0 +1,88 @@
+/* === Style global === */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #333;
+}
+
+/* === Conteneur principal === */
+.container {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+}
+
+/* === Titre === */
+.app-title {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #2c3e50;
+}
+
+/* === Input + bouton === */
+.sous-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sous-input {
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #74ebd5;
+  border-radius: 12px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.sous-input:focus {
+  border-color: #9face6;
+  box-shadow: 0 0 10px rgba(159, 172, 230, 0.5);
+}
+
+/* === Bouton === */
+.button {
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  transform: scale(1.05);
+}
+
+/* === Résultat météo === */
+#resultat {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #2c3e50;
+  min-height: 50px;
+}
+
+/* === Image météo === */
+#authority-image {
+  margin-top: 15px;
+}
+
+#authority-image img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
